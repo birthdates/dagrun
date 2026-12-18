@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dagrun — Interactive CI/CD &amp; Build DAG Studio</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">◆</span>
+      <div>
+        <h1>dagrun</h1>
+        <span class="subtitle">Critical-Path Simulator &amp; Pipeline Optimizer</span>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button id="btn-export-dag" class="btn">Export DAG SVG</button>
+      <button id="btn-export-gantt" class="btn">Export Gantt SVG</button>
+      <button id="btn-run-mc" class="btn btn-primary">Run Monte Carlo</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <section class="card">
+        <h2>Simulation Controls</h2>
+        <label class="field">
+          <span>Workers: <strong id="val-workers">4</strong></span>
+          <input id="input-workers" type="range" min="1" max="16" value="4" />
+        </label>
+        <label class="field">
+          <span>Scheduling Policy</span>
+          <select id="input-policy">
+            <option value="critical-path">Critical Path (Upward Rank)</option>
+            <option value="longest-first">Longest Task First</option>
+            <option value="shortest-first">Shortest Task First</option>
+            <option value="priority">Explicit Priority</option>
+            <option value="fifo">FIFO Ready Time</option>
+          </select>
+        </label>
+        <div class="row-2">
+          <label class="field">
+            <span>CPU Cap</span>
+            <input id="input-cpu" type="number" min="1" placeholder="∞" />
+          </label>
+          <label class="field">
+            <span>RAM (GB)</span>
+            <input id="input-mem" type="number" min="1" placeholder="∞" />
+          </label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Cache Simulator</h2>
+        <p class="hint">Toggle tasks to simulate cache hits and see real end-to-end savings.</p>
+        <div id="cache-list" class="cache-list"></div>
+      </section>
+
+      <section class="card">
+        <h2>Pipeline Manifest (JSON / YAML / Make)</h2>
+        <textarea id="manifest-editor" spellcheck="false"></textarea>
+        <button id="btn-apply" class="btn btn-primary full">Apply &amp; Simulate</button>
+        <div id="editor-error" class="error-box hidden"></div>
+      </section>
+    </aside>
+
+    <section class="workspace">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-label">Makespan</span>
+          <strong id="kpi-makespan" class="kpi-value">—</strong>
+          <span id="kpi-overhead" class="kpi-sub">vs theoretical floor</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Critical Path</span>
+          <strong id="kpi-cpm" class="kpi-value">—</strong>
+          <span id="kpi-crit-count" class="kpi-sub">0 tasks</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Utilization</span>
+          <strong id="kpi-util" class="kpi-value">—</strong>
+          <span id="kpi-peak" class="kpi-sub">peak workers</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Sweet Spot</span>
+          <strong id="kpi-knee" class="kpi-value">—</strong>
+          <span id="kpi-cache" class="kpi-sub">no cache hits</span>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="dag">Dependency DAG</button>
+        <button class="tab" data-tab="gantt">Worker Gantt</button>
+        <button class="tab" data-tab="scaling">Scaling Sweep</button>
+        <button class="tab" data-tab="montecarlo">Monte Carlo</button>
+      </div>
+
+      <div id="view-dag" class="panel active">
+        <div class="svg-wrap" id="dag-container"></div>
+      </div>
+      <div id="view-gantt" class="panel">
+        <div class="svg-wrap" id="gantt-container"></div>
+      </div>
+      <div id="view-scaling" class="panel">
+        <div class="svg-wrap" id="scaling-container"></div>
+      </div>
+      <div id="view-montecarlo" class="panel">
+        <div class="svg-wrap" id="mc-container">
+          <p class="empty-state">Click <strong>Run Monte Carlo</strong> to simulate duration uncertainty (P50 / P90 / P95 / P99).</p>
+        </div>
+      </div>
+
+      <section class="card">
+        <h2>Top Optimization Recommendations</h2>
+        <div id="rec-list" class="rec-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

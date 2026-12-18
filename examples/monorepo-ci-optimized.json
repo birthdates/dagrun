@@ -1,0 +1,26 @@
+{
+  "name": "monorepo-ci-optimized",
+  "description": "Optimized monorepo CI with sharded E2E tests and cached dependency install.",
+  "version": "1.1.0",
+  "defaults": {
+    "workers": 4,
+    "totalCpu": 8,
+    "totalMemoryGb": 16
+  },
+  "tasks": [
+    { "id": "checkout", "group": "setup", "duration": 8, "needs": [], "cpu": 1, "memoryGb": 1 },
+    { "id": "install-deps", "group": "setup", "duration": 8, "needs": ["checkout"], "cacheable": true, "cachedDuration": 4, "cpu": 2, "memoryGb": 3 },
+    { "id": "lint", "group": "quality", "duration": 18, "needs": ["install-deps"], "cacheable": true, "cpu": 1, "memoryGb": 1 },
+    { "id": "typecheck", "group": "quality", "duration": 26, "needs": ["install-deps"], "cacheable": true, "cpu": 2, "memoryGb": 2 },
+    { "id": "sec-audit", "group": "quality", "duration": 16, "needs": ["install-deps"], "cpu": 1, "memoryGb": 1 },
+    { "id": "build-core", "group": "build", "duration": 26, "needs": ["install-deps"], "cacheable": true, "cpu": 2, "memoryGb": 3 },
+    { "id": "build-api", "group": "build", "duration": 30, "needs": ["build-core"], "cacheable": true, "cpu": 2, "memoryGb": 3 },
+    { "id": "build-web", "group": "build", "duration": 36, "needs": ["build-core"], "cacheable": true, "cpu": 2, "memoryGb": 4 },
+    { "id": "unit-core", "group": "test", "duration": 28, "needs": ["build-core"], "cpu": 2, "memoryGb": 2 },
+    { "id": "unit-api", "group": "test", "duration": 42, "needs": ["build-api"], "cpu": 2, "memoryGb": 2 },
+    { "id": "e2e-web-shard-1", "group": "test", "duration": 42, "needs": ["build-web", "build-api"], "cpu": 2, "memoryGb": 4 },
+    { "id": "e2e-web-shard-2", "group": "test", "duration": 40, "needs": ["build-web", "build-api"], "cpu": 2, "memoryGb": 4 },
+    { "id": "docker-image", "group": "package", "duration": 22, "needs": ["build-api", "build-web"], "cacheable": true, "cpu": 2, "memoryGb": 4 },
+    { "id": "deploy-staging", "group": "release", "duration": 24, "needs": ["lint", "typecheck", "sec-audit", "unit-core", "unit-api", "e2e-web-shard-1", "e2e-web-shard-2", "docker-image"], "cpu": 1, "memoryGb": 2 }
+  ]
+}

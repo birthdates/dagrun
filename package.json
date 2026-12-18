@@ -1,0 +1,55 @@
+{
+  "name": "dagrun",
+  "version": "1.0.0",
+  "description": "Build pipeline & CI/CD DAG critical-path simulator, resource-constrained scheduler, Monte Carlo latency analyzer, and interactive optimization studio.",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "bin": {
+    "dagrun": "./dist/cli/main.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "web",
+    "examples",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:test": "tsc -p tsconfig.test.json",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit",
+    "test": "npm run build && npm run build:test && node --test dist-test/tests/*.test.js",
+    "clean": "rm -rf dist dist-test",
+    "start": "node dist/cli/main.js serve examples/monorepo-ci.json",
+    "demo": "node dist/cli/main.js analyze examples/monorepo-ci.json --workers 4",
+    "render-docs": "node dist/cli/main.js render examples/monorepo-ci.json --out-dir docs/images --workers 4 --iterations 1500"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "dag",
+    "ci-cd",
+    "critical-path",
+    "scheduler",
+    "monte-carlo",
+    "github-actions",
+    "makefile",
+    "pipeline",
+    "build-graph",
+    "optimization"
+  ],
+  "author": "Liam",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

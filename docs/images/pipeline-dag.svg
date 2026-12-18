@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1194 426" width="1194" height="426">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#484f58"/></marker>
+  <marker id="arrow-crit" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#f85149"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="28" y="34" fill="#e6edf3" font-family="ui-sans-serif,system-ui,sans-serif" font-size="17" font-weight="700">monorepo-ci — Dependency Graph</text>
+<text x="28" y="54" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">13 tasks · 20 edges · Critical path 226s · Serial work 420s (1.86x parallelism)</text>
+<g transform="translate(984,24)">
+  <rect width="12" height="12" rx="3" fill="#3d1619" stroke="#f85149"/>
+  <text x="18" y="10" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11">Critical path</text>
+  <rect x="104" width="12" height="12" rx="3" fill="#161b22" stroke="#30363d"/>
+  <text x="122" y="10" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11">Slack task</text>
+</g>
+<path d="M 196 217 C 217 217, 217 217, 238 217" fill="none" stroke="#f85149" stroke-width="2.6" marker-end="url(#arrow-crit)" opacity="1"/>
+<path d="M 386 217 C 407 217, 407 180, 428 180" fill="none" stroke="#484f58" stroke-width="1.4" marker-end="url(#arrow)" opacity="0.72"/>
+<path d="M 386 217 C 407 217, 407 328, 428 328" fill="none" stroke="#484f58" stroke-width="1.4" marker-end="url(#arrow)" opacity="0.72"/>
+<path d="M 386 217 C 407 217, 407 254, 428 254" fill="none" stroke="#484f58" stroke-width="1.4" marker-end="url(#arrow)" opacity="0.72"/>
+<path d="M 386 217 C 407 217, 407 106, 428 106" fill="none" stroke="#f85149" stroke-width="2.6" marker-end="url(#arrow-crit)" opacity="1"/>
+<path d="M 576 106 C 597 106, 597 143, 618 143" fill="none" stroke="#484f58" stroke-width="1.4" marker-end="url(#arrow)" opacity="0.72"/>
+<path d="M 576 106 C 597 106, 597 217, 618 217" fill="none" stroke="#f85149" stroke-width="2.6" marker-end="url(#arrow-crit)" opacity="1"/>
+<path d="M 576 106 C 597 106, 597 291, 618 291" fill="none" stroke="#484f58" stroke-width="1.4" marker-end="url(#arrow)" opacity="0.72"/>
+<path d="M 766 143 C 787 143, 787 291, 808 291" fill="none" stroke="#484f58" stroke-width="1.4" marker-end="url(#arrow)" opacity="0.72"/>
+<path d="M 766 143 C 787 143, 787 217, 808 217" fill="none" stroke="#484f58" stroke-width="1.4" marker-end="url(#arrow)" opacity="0.72"/>
+<path d="M 766 143 C 787 143, 787 143, 808 143" fill="none" stroke="#484f58" stroke-width="1.4" marker-end="url(#arrow)" opacity="0.72"/>
+<path d="M 766 217 C 787 217, 787 217, 808 217" fill="none" stroke="#f85149" stroke-width="2.6" marker-end="url(#arrow-crit)" opacity="1"/>
+<path d="M 766 217 C 787 217, 787 143, 808 143" fill="none" stroke="#484f58" stroke-width="1.4" marker-end="url(#arrow)" opacity="0.72"/>
+<path d="M 956 143 C 977 143, 977 217, 998 217" fill="none" stroke="#484f58" stroke-width="1.4" marker-end="url(#arrow)" opacity="0.72"/>
+<path d="M 956 217 C 977 217, 977 217, 998 217" fill="none" stroke="#f85149" stroke-width="2.6" marker-end="url(#arrow-crit)" opacity="1"/>
+<path d="M 576 180 C 787 180, 787 217, 998 217" fill="none" stroke="#484f58" stroke-width="1.4" marker-end="url(#arrow)" opacity="0.72"/>
+<path d="M 576 254 C 787 254, 787 217, 998 217" fill="none" stroke="#484f58" stroke-width="1.4" marker-end="url(#arrow)" opacity="0.72"/>
+<path d="M 576 328 C 787 328, 787 217, 998 217" fill="none" stroke="#484f58" stroke-width="1.4" marker-end="url(#arrow)" opacity="0.72"/>
+<path d="M 956 291 C 977 291, 977 217, 998 217" fill="none" stroke="#484f58" stroke-width="1.4" marker-end="url(#arrow)" opacity="0.72"/>
+<path d="M 766 291 C 882 291, 882 217, 998 217" fill="none" stroke="#484f58" stroke-width="1.4" marker-end="url(#arrow)" opacity="0.72"/>
+<g transform="translate(48,193)">
+  <rect width="148" height="48" rx="8" fill="#3d1619" stroke="#f85149" stroke-width="2"/>
+  <text x="12" y="20" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="600">checkout</text>
+  <text x="12" y="36" fill="#ffa198" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10.5">8s · slack 0s</text>
+</g>
+<g transform="translate(238,193)">
+  <rect width="148" height="48" rx="8" fill="#3d1619" stroke="#f85149" stroke-width="2"/>
+  <text x="12" y="20" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="600">install-deps</text>
+  <text x="12" y="36" fill="#ffa198" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10.5">32s · slack 0s</text>
+</g>
+<g transform="translate(428,82)">
+  <rect width="148" height="48" rx="8" fill="#3d1619" stroke="#f85149" stroke-width="2"/>
+  <text x="12" y="20" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="600">build-core</text>
+  <text x="12" y="36" fill="#ffa198" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10.5">38s · slack 0s</text>
+</g>
+<g transform="translate(618,119)">
+  <rect width="148" height="48" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="12" y="20" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="600">build-api</text>
+  <text x="12" y="36" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10.5">34s · slack 12s</text>
+</g>
+<g transform="translate(618,193)">
+  <rect width="148" height="48" rx="8" fill="#3d1619" stroke="#f85149" stroke-width="2"/>
+  <text x="12" y="20" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="600">build-web</text>
+  <text x="12" y="36" fill="#ffa198" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10.5">46s · slack 0s</text>
+</g>
+<g transform="translate(808,119)">
+  <rect width="148" height="48" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="12" y="20" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="600">docker-image</text>
+  <text x="12" y="36" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10.5">30s · slack 48s</text>
+</g>
+<g transform="translate(808,193)">
+  <rect width="148" height="48" rx="8" fill="#3d1619" stroke="#f85149" stroke-width="2"/>
+  <text x="12" y="20" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="600">e2e-web</text>
+  <text x="12" y="36" fill="#ffa198" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10.5">78s · slack 0s</text>
+</g>
+<g transform="translate(428,156)">
+  <rect width="148" height="48" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="12" y="20" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="600">lint</text>
+  <text x="12" y="36" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10.5">18s · slack 144s</text>
+</g>
+<g transform="translate(428,230)">
+  <rect width="148" height="48" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="12" y="20" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="600">sec-audit</text>
+  <text x="12" y="36" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10.5">16s · slack 146s</text>
+</g>
+<g transform="translate(428,304)">
+  <rect width="148" height="48" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="12" y="20" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="600">typecheck</text>
+  <text x="12" y="36" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10.5">26s · slack 136s</text>
+</g>
+<g transform="translate(808,267)">
+  <rect width="148" height="48" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="12" y="20" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="600">unit-api</text>
+  <text x="12" y="36" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10.5">42s · slack 48s</text>
+</g>
+<g transform="translate(618,267)">
+  <rect width="148" height="48" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="12" y="20" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="600">unit-core</text>
+  <text x="12" y="36" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10.5">28s · slack 96s</text>
+</g>
+<g transform="translate(998,193)">
+  <rect width="148" height="48" rx="8" fill="#3d1619" stroke="#f85149" stroke-width="2"/>
+  <text x="12" y="20" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="600">deploy-staging</text>
+  <text x="12" y="36" fill="#ffa198" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10.5">24s · slack 0s</text>
+</g>
+</svg>

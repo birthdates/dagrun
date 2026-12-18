@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 324" width="920" height="324">
+<rect width="100%" height="100%" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="34" fill="#e6edf3" font-family="ui-sans-serif,system-ui,sans-serif" font-size="17" font-weight="700">monorepo-ci — Worker Gantt Timeline</text>
+<text x="24" y="54" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Makespan 226s · 4 workers · Policy: critical-path · Avg utilization 46%</text>
+<line x1="108" y1="76" x2="108" y2="262" stroke="#30363d" stroke-dasharray="3,4"/>
+<text x="108" y="282" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="11">0s</text>
+<line x1="238" y1="76" x2="238" y2="262" stroke="#30363d" stroke-dasharray="3,4"/>
+<text x="238" y="282" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="11">38s</text>
+<line x1="368" y1="76" x2="368" y2="262" stroke="#30363d" stroke-dasharray="3,4"/>
+<text x="368" y="282" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="11">75s</text>
+<line x1="498" y1="76" x2="498" y2="262" stroke="#30363d" stroke-dasharray="3,4"/>
+<text x="498" y="282" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="11">113s</text>
+<line x1="628" y1="76" x2="628" y2="262" stroke="#30363d" stroke-dasharray="3,4"/>
+<text x="628" y="282" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="11">151s</text>
+<line x1="757.9999999999999" y1="76" x2="757.9999999999999" y2="262" stroke="#30363d" stroke-dasharray="3,4"/>
+<text x="757.9999999999999" y="282" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="11">188s</text>
+<line x1="888" y1="76" x2="888" y2="262" stroke="#30363d" stroke-dasharray="3,4"/>
+<text x="888" y="282" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="11">226s</text>
+<rect x="108" y="90" width="780" height="34" rx="5" fill="#161b22"/>
+<text x="24" y="110" fill="#e6edf3" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="600">Worker 1</text>
+<text x="24" y="123" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">100% busy</text>
+<rect x="108" y="134" width="780" height="34" rx="5" fill="#161b22"/>
+<text x="24" y="154" fill="#e6edf3" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="600">Worker 2</text>
+<text x="24" y="167" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">45% busy</text>
+<rect x="108" y="178" width="780" height="34" rx="5" fill="#161b22"/>
+<text x="24" y="198" fill="#e6edf3" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="600">Worker 3</text>
+<text x="24" y="211" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">34% busy</text>
+<rect x="108" y="222" width="780" height="34" rx="5" fill="#161b22"/>
+<text x="24" y="242" fill="#e6edf3" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="600">Worker 4</text>
+<text x="24" y="255" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">7% busy</text>
+<rect x="108.0" y="92" width="26.1" height="30" rx="4" fill="#3d1619" stroke="#f85149" stroke-width="1.3"/>
+<rect x="135.6" y="92" width="108.9" height="30" rx="4" fill="#3d1619" stroke="#f85149" stroke-width="1.3"/>
+<text x="141.6" y="111" fill="#e6edf3" font-family="ui-monospace,Menlo,monospace" font-size="10.5">install-deps</text>
+<rect x="246.1" y="92" width="129.7" height="30" rx="4" fill="#3d1619" stroke="#f85149" stroke-width="1.3"/>
+<text x="252.1" y="111" fill="#e6edf3" font-family="ui-monospace,Menlo,monospace" font-size="10.5">build-core</text>
+<rect x="246.1" y="136" width="88.2" height="30" rx="4" fill="#132a44" stroke="#58a6ff" stroke-width="1.3"/>
+<text x="252.1" y="155" fill="#e6edf3" font-family="ui-monospace,Menlo,monospace" font-size="10.5">typecheck</text>
+<rect x="246.1" y="180" width="60.6" height="30" rx="4" fill="#132a44" stroke="#58a6ff" stroke-width="1.3"/>
+<text x="252.1" y="199" fill="#e6edf3" font-family="ui-monospace,Menlo,monospace" font-size="10.5">lint</text>
+<rect x="246.1" y="224" width="53.7" height="30" rx="4" fill="#132a44" stroke="#58a6ff" stroke-width="1.3"/>
+<text x="252.1" y="243" fill="#e6edf3" font-family="ui-monospace,Menlo,monospace" font-size="10.5">sec-au…</text>
+<rect x="377.2" y="92" width="157.3" height="30" rx="4" fill="#3d1619" stroke="#f85149" stroke-width="1.3"/>
+<text x="383.2" y="111" fill="#e6edf3" font-family="ui-monospace,Menlo,monospace" font-size="10.5">build-web</text>
+<rect x="377.2" y="136" width="115.8" height="30" rx="4" fill="#132a44" stroke="#58a6ff" stroke-width="1.3"/>
+<text x="383.2" y="155" fill="#e6edf3" font-family="ui-monospace,Menlo,monospace" font-size="10.5">build-api</text>
+<rect x="377.2" y="180" width="95.1" height="30" rx="4" fill="#132a44" stroke="#58a6ff" stroke-width="1.3"/>
+<text x="383.2" y="199" fill="#e6edf3" font-family="ui-monospace,Menlo,monospace" font-size="10.5">unit-core</text>
+<rect x="494.5" y="136" width="143.5" height="30" rx="4" fill="#132a44" stroke="#58a6ff" stroke-width="1.3"/>
+<text x="500.5" y="155" fill="#e6edf3" font-family="ui-monospace,Menlo,monospace" font-size="10.5">unit-api</text>
+<rect x="536.0" y="92" width="267.7" height="30" rx="4" fill="#3d1619" stroke="#f85149" stroke-width="1.3"/>
+<text x="542.0" y="111" fill="#e6edf3" font-family="ui-monospace,Menlo,monospace" font-size="10.5">e2e-web</text>
+<rect x="536.0" y="180" width="102.0" height="30" rx="4" fill="#132a44" stroke="#58a6ff" stroke-width="1.3"/>
+<text x="542.0" y="199" fill="#e6edf3" font-family="ui-monospace,Menlo,monospace" font-size="10.5">docker-image</text>
+<rect x="805.2" y="92" width="81.3" height="30" rx="4" fill="#3d1619" stroke="#f85149" stroke-width="1.3"/>
+<text x="811.2" y="111" fill="#e6edf3" font-family="ui-monospace,Menlo,monospace" font-size="10.5">deploy-st…</text>
+<g transform="translate(24,302)">
+  <rect width="11" height="11" rx="2" fill="#3d1619" stroke="#f85149"/>
+  <text x="16" y="10" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11">Critical path</text>
+  <rect x="104" width="11" height="11" rx="2" fill="#132a44" stroke="#58a6ff"/>
+  <text x="120" y="10" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11">Parallel task</text>
+  <rect x="206" width="11" height="11" rx="2" fill="#122d1b" stroke="#3fb950"/>
+  <text x="222" y="10" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11">Cached task</text>
+</g>
+</svg>

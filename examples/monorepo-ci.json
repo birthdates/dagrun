@@ -1,0 +1,25 @@
+{
+  "name": "monorepo-ci",
+  "description": "Realistic full-stack monorepo CI/CD pipeline with parallel builds, tests, security scans, and release gates.",
+  "version": "1.0.0",
+  "defaults": {
+    "workers": 4,
+    "totalCpu": 8,
+    "totalMemoryGb": 16
+  },
+  "tasks": [
+    { "id": "checkout", "group": "setup", "duration": 8, "needs": [], "cpu": 1, "memoryGb": 1 },
+    { "id": "install-deps", "group": "setup", "duration": 32, "needs": ["checkout"], "cacheable": true, "cachedDuration": 5, "cpu": 2, "memoryGb": 3 },
+    { "id": "lint", "group": "quality", "duration": 18, "needs": ["install-deps"], "cacheable": true, "cachedDuration": 3, "cpu": 1, "memoryGb": 1 },
+    { "id": "typecheck", "group": "quality", "duration": 26, "needs": ["install-deps"], "cacheable": true, "cachedDuration": 4, "cpu": 2, "memoryGb": 2 },
+    { "id": "sec-audit", "group": "quality", "duration": 16, "needs": ["install-deps"], "cacheable": false, "cpu": 1, "memoryGb": 1 },
+    { "id": "build-core", "group": "build", "duration": 38, "needs": ["install-deps"], "cacheable": true, "cachedDuration": 6, "cpu": 2, "memoryGb": 3 },
+    { "id": "build-api", "group": "build", "duration": 34, "needs": ["build-core"], "cacheable": true, "cachedDuration": 5, "cpu": 2, "memoryGb": 3 },
+    { "id": "build-web", "group": "build", "duration": 46, "needs": ["build-core"], "cacheable": true, "cachedDuration": 7, "cpu": 2, "memoryGb": 4 },
+    { "id": "unit-core", "group": "test", "duration": 28, "needs": ["build-core"], "cpu": 2, "memoryGb": 2 },
+    { "id": "unit-api", "group": "test", "duration": 42, "needs": ["build-api"], "cpu": 2, "memoryGb": 2 },
+    { "id": "e2e-web", "group": "test", "duration": 78, "needs": ["build-web", "build-api"], "cpu": 2, "memoryGb": 4, "uncertainty": { "min": 60, "mode": 78, "max": 125, "distribution": "pert", "flakeRate": 0.08 } },
+    { "id": "docker-image", "group": "package", "duration": 30, "needs": ["build-api", "build-web"], "cacheable": true, "cachedDuration": 8, "cpu": 2, "memoryGb": 4 },
+    { "id": "deploy-staging", "group": "release", "duration": 24, "needs": ["checkout", "lint", "typecheck", "sec-audit", "unit-core", "unit-api", "e2e-web", "docker-image"], "cpu": 1, "memoryGb": 2 }
+  ]
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" width="880" height="380">
+<rect width="100%" height="100%" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="26" y="34" fill="#e6edf3" font-family="ui-sans-serif,system-ui,sans-serif" font-size="17" font-weight="700">monorepo-ci — Monte Carlo Duration Distribution</text>
+<text x="26" y="54" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">1500 simulated runs (seed=42) · Mean 245.12s · σ=23.37s · P99=333.18s</text>
+<line x1="62" y1="324" x2="846" y2="324" stroke="#30363d"/>
+<line x1="62" y1="82" x2="62" y2="324" stroke="#30363d"/>
+<rect x="63.5" y="316.1" width="40.6" height="7.9" rx="3" fill="#bc8cff" opacity="0.82"/>
+<rect x="107.1" y="278.7" width="40.6" height="45.3" rx="3" fill="#bc8cff" opacity="0.82"/>
+<rect x="150.6" y="175.8" width="40.6" height="148.2" rx="3" fill="#bc8cff" opacity="0.82"/>
+<rect x="194.2" y="82.0" width="40.6" height="242.0" rx="3" fill="#bc8cff" opacity="0.82"/>
+<rect x="237.7" y="84.0" width="40.6" height="240.0" rx="3" fill="#bc8cff" opacity="0.82"/>
+<rect x="281.3" y="184.3" width="40.6" height="139.7" rx="3" fill="#bc8cff" opacity="0.82"/>
+<rect x="324.8" y="263.7" width="40.6" height="60.3" rx="3" fill="#bc8cff" opacity="0.82"/>
+<rect x="368.4" y="300.4" width="40.6" height="23.6" rx="3" fill="#bc8cff" opacity="0.82"/>
+<rect x="411.9" y="312.2" width="40.6" height="11.8" rx="3" fill="#f85149" opacity="0.8"/>
+<rect x="455.5" y="312.2" width="40.6" height="11.8" rx="3" fill="#f85149" opacity="0.8"/>
+<rect x="499.1" y="312.9" width="40.6" height="11.1" rx="3" fill="#f85149" opacity="0.8"/>
+<rect x="542.6" y="310.9" width="40.6" height="13.1" rx="3" fill="#f85149" opacity="0.8"/>
+<rect x="586.2" y="312.9" width="40.6" height="11.1" rx="3" fill="#f85149" opacity="0.8"/>
+<rect x="629.7" y="315.5" width="40.6" height="8.5" rx="3" fill="#f85149" opacity="0.8"/>
+<rect x="673.3" y="320.1" width="40.6" height="3.9" rx="3" fill="#f85149" opacity="0.8"/>
+<rect x="716.8" y="321.4" width="40.6" height="2.6" rx="3" fill="#f85149" opacity="0.8"/>
+<rect x="760.4" y="322.0" width="40.6" height="2.0" rx="3" fill="#f85149" opacity="0.8"/>
+<rect x="803.9" y="323.3" width="40.6" height="0.7" rx="3" fill="#f85149" opacity="0.8"/>
+<line x1="244.4" y1="74" x2="244.4" y2="324" stroke="#3fb950" stroke-width="2" stroke-dasharray="4,3"/>
+<text x="244.4" y="68" text-anchor="middle" fill="#3fb950" font-family="ui-monospace,Menlo,monospace" font-size="10.5" font-weight="600">P50 240.59s</text>
+<line x1="370.8" y1="74" x2="370.8" y2="324" stroke="#d29922" stroke-width="2" stroke-dasharray="4,3"/>
+<text x="370.8" y="56" text-anchor="middle" fill="#d29922" font-family="ui-monospace,Menlo,monospace" font-size="10.5" font-weight="600">P90 268.19s</text>
+<line x1="509.6" y1="74" x2="509.6" y2="324" stroke="#f85149" stroke-width="2" stroke-dasharray="4,3"/>
+<text x="509.6" y="68" text-anchor="middle" fill="#f85149" font-family="ui-monospace,Menlo,monospace" font-size="10.5" font-weight="600">P95 298.48s</text>
+<text x="62.0" y="346" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="11">201s</text>
+<text x="218.8" y="346" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="11">235s</text>
+<text x="375.6" y="346" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="11">269s</text>
+<text x="532.4" y="346" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="11">303s</text>
+<text x="689.2" y="346" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="11">338s</text>
+<text x="846.0" y="346" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="11">372s</text>
+<text x="440" y="366" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11.5">Simulated Pipeline Makespan (seconds)</text>
+</svg>
